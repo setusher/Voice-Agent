@@ -6,3 +6,15 @@ dist/
 build/
 .env
 *.log
+node_modules/
+web/node_modules/
+.next/
+out/
+dist/
+build/
+*.log
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
