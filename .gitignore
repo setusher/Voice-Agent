@@ -1,3 +1,8 @@
 .env
 .env.local
-nodemodules
+node_modulesnode_modules/
+.next/
+dist/
+build/
+.env
+*.log
